@@ -13,8 +13,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PlayVerse | Portfolio + Game Lab",
-  description: "A bamboo-inspired portfolio and game hub UI powered by Next.js.",
+  title: "NexHub | Gaming Platform",
+  description: "The ultimate gaming platform with multiplayer games, leaderboards, and social features.",
 };
 
 export default function RootLayout({

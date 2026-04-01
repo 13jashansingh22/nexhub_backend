@@ -47,19 +47,19 @@ export default function Home() {
 
           <div className="fade-up-delay-1 grid gap-4 md:grid-cols-3">
             <div className="rounded-2xl border border-white/10 bg-black/20 p-4">
-              <p className="text-xs uppercase tracking-[0.18em] text-[var(--text-muted)]">Identity</p>
-              <h3 className="mt-2 text-lg font-semibold">Bamboo Rhythm UI</h3>
-              <p className="mt-2 text-sm text-[var(--text-muted)]">Organic geometry + sharp game HUD contrast.</p>
+              <p className="text-xs uppercase tracking-[0.18em] text-[var(--text-muted)]">Features</p>
+              <h3 className="mt-2 text-lg font-semibold">Multiplayer Games</h3>
+              <p className="mt-2 text-sm text-[var(--text-muted)]">15+ competitive games with real-time matchmaking.</p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-black/20 p-4">
               <p className="text-xs uppercase tracking-[0.18em] text-[var(--text-muted)]">Backend</p>
               <h3 className="mt-2 text-lg font-semibold">MongoDB Connected</h3>
-              <p className="mt-2 text-sm text-[var(--text-muted)]">Auth, leaderboard, and progress endpoints prepared.</p>
+              <p className="mt-2 text-sm text-[var(--text-muted)]">User auth, leaderboards, stats, and achievements.</p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-black/20 p-4">
               <p className="text-xs uppercase tracking-[0.18em] text-[var(--text-muted)]">Deploy</p>
-              <h3 className="mt-2 text-lg font-semibold">Vercel Ready</h3>
-              <p className="mt-2 text-sm text-[var(--text-muted)]">Environment-driven config for production launch.</p>
+              <h3 className="mt-2 text-lg font-semibold">Netlify Live</h3>
+              <p className="mt-2 text-sm text-[var(--text-muted)]">Fully connected to production backend.</p>
             </div>
           </div>
 
